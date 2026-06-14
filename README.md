@@ -2,7 +2,7 @@
 
 Collection of PCB design projects completed in Altium Designer to practice schematic capture, PCB layout, design-rule checks, BOM generation, and fabrication-output workflows.
 
-These boards were intentionally simple projects used to develop a complete PCB design process from schematic to manufacturing files.
+These projects were built to practice a complete PCB design workflow from schematic capture to manufacturing files.
 
 ## Projects
 
@@ -32,4 +32,4 @@ A simple LED chaser board designed to practice schematic capture, component plac
 
 ## Purpose
 
-This index gives recruiters and engineers one place to view multiple Altium PCB workflow projects. Each linked project includes its own documentation and design files.
+This index gives recruiters and engineers one place to view multiple Altium PCB workflow projects. Each linked project includes its own documentation, design files, BOM, and fabrication outputs.
